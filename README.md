@@ -57,13 +57,7 @@ df = df.rename(columns={"Annual CO₂ emissions": "Annual Carbon Dioxide Emissio
 # Drop any rows with null values
 df = df.dropna()
 
-# Export merged dataset
-try:
-    df.to_csv(r"C:\Users\Hans Christopher\Documents\DATA ANALYST TOOLS\PYTHON\Worl Energy Data Analysis\Output Files\CSV\Cleaned_data.csv", index=False)
-    print("✅ Data uploaded successfully")
-except Exception as e:
-    print(f"❌ Error: {e}")
-
+```
 ## 📈 Results
 
 - After cleaning the dataset located [**here**](Output%20Files/CSV/Cleaned_data.csv), we analyzed global energy consumption and carbon emissions.  
