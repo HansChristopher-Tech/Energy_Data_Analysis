@@ -60,7 +60,7 @@ df = df.dropna()
 ```
 ## 📈 Results
 
-- After cleaning the dataset located [**here**](Output%20Files/CSV/Cleaned_data.csv), we analyzed global energy consumption and carbon emissions.  
+- After cleaning the dataset. The dataset was saved [**here**](Output%20Files/CSV/Cleaned_data.csv). We proceeded to analyzed global energy consumption and carbon emissions.  
 
 ### 🛠️ Data Preparation
 ```python
