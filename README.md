@@ -1,9 +1,4 @@
-Got it ✅ You want **everything in one clean README.md code block** so you can copy–paste directly into GitHub.
-Here’s the **final compiled version**:
 
----
-
-````markdown
 # 🌍 World Energy Data Analysis: BAU vs. Renewable Transition Scenarios
 
 **Sources:**  
